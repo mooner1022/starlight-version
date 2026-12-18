@@ -1,9 +1,9 @@
 {
     "snapshot": {
         "version": "1.3.0-261218",
-        "versionCode": 1000215,
-        "changelog": "snapshot-1000215.md",
-        "downloadUrl": "https://github.com/mooner1022/StarLight/releases/download/snapshot-1000215/StarLight-1.3.0-261218.apk"
+        "versionCode": 1000216,
+        "changelog": "snapshot-1000216.md",
+        "downloadUrl": "https://github.com/mooner1022/StarLight/releases/download/snapshot-1000216/StarLight-1.3.0-261218.apk"
     },
     "beta": {
         "version": "1.2.0-261114",
